@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b0b0d">
+<title>TongTech Awards 2026 — Story Viewer</title>
+<link rel="icon" href="assets/mark.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <button disabled id="brand" aria-label="Koleksi TongTech Awards 2026"><img src="assets/mark.svg" alt="">TongTech Awards 2026</button>
+  <div class="tools">
+    <button class="icon" data-icon="grid" disabled id="library" title="Koleksi Story"></button>
+    <button class="icon" data-icon="full" disabled id="expand" title="Layar penuh"></button>
+  </div>
+</header>
+<main id="viewer" hidden>
+  <div id="track"></div>
+  <div id="hint"><span><kbd data-icon="left"></kbd><kbd data-icon="right"></kbd>Navigasi</span><span><kbd>Spasi</kbd>Jeda</span><span><kbd>Esc</kbd>Tutup</span></div>
+</main>
+<main id="end" hidden></main>
+<main id="collection" class="page" hidden></main>
+<p class="notice" id="notice" role="status">Memuat Story…</p>
+<noscript>Aktifkan JavaScript untuk melihat Story.</noscript>
+<div id="toast" role="status" hidden></div>
+<script src="viewer.js"></script>
+
+</body></html>

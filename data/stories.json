@@ -1,0 +1,183 @@
+{
+  "defaults": {
+    "duration": 10,
+    "background": "#262433",
+    "color": "#ffffff",
+    "position": "bottom",
+    "align": "left",
+    "fit": "cover",
+    "shade": true
+  },
+  "adPlacements": [
+    {
+          "after": 5,
+          "adId": "temankereta"
+        },
+        {
+              "after": 8,
+              "adId": "vitro"
+            },
+            {
+                  "after": 12,
+                  "adId": "howtofix"
+                },
+                {
+                      "after": 15,
+                      "adId": "klero"
+                    },
+                    {
+                          "after": 18,
+                          "adId": "duacincincode"
+                        }
+  ],
+  "categories": [
+    {
+          "name": "Opening",
+          "stories": [
+            {
+              "type": "video",
+              "src": "assets/stories/opening.mp4"
+            },
+            {
+              "type": "video",
+              "src": "assets/stories/categories.mp4"
+            },
+            {
+              "type": "video",
+              "src": "assets/stories/rundown.mp4"
+            }
+          ]
+        },
+        {
+          "name": "Prelude",
+              "stories": [
+                {
+                  "type": "video",
+                  "src": "assets/stories/indonesiaraya.mp4"
+                },
+                {
+                  "type": "video",
+                  "src": "assets/stories/sambutaneten.mp4"
+                },
+                {
+                  "type": "video",
+                  "src": "assets/stories/gueststar1.mp4"
+                },
+                {
+                  "type": "video",
+                  "src": "assets/stories/gueststar2.mp4"
+                },
+                {
+                  "type": "video",
+                  "src": "assets/stories/sambutanmc.mp4"
+                },
+                {
+                  "type": "video",
+                  "src": "assets/stories/gueststar3.mp4"
+                }
+              ]
+            },
+            {
+              "name": "Awards",
+                  "stories": [
+                    {
+                      "type": "video",
+                      "src": "assets/stories/awards/mostactivemember.mp4"
+                    },
+                    {
+                      "type": "video",
+                      "src": "assets/stories/awards/risingstar.mp4"
+                    },
+                    {
+                      "type": "video",
+                      "src": "assets/stories/awards/communitymvp.mp4"
+                    },
+                    {
+                      "type": "video",
+                      "src": "assets/stories/awards/commedianoftheyear.mp4"
+                    },
+                    {
+                      "type": "video",
+                      "src": "assets/stories/awards/mosthelpmember.mp4"
+                    },
+                    {
+                      "type": "video",
+                      "src": "assets/stories/awards/mostrecogmember.mp4"
+                    },
+                    {
+                      "type": "video",
+                      "src": "assets/stories/awards/bestdeveloper.mp4"
+                    },
+                    {
+                      "type": "video",
+                      "src": "assets/stories/awards/techinnovator.mp4"
+                    },
+                    {
+                      "type": "video",
+                      "src": "assets/stories/awards/memberoftheyear.mp4"
+                    },
+                    {
+                      "type": "video",
+                      "src": "assets/stories/awards/devoftheyear.mp4"
+                    },
+                    {
+                      "type": "video",
+                      "src": "assets/stories/awards/bestofthebest.mp4"
+                    }
+                  ]
+                },
+                {
+                          "name": "Closing",
+                              "stories": [
+                                {
+                                  "type": "video",
+                                  "src": "assets/stories/penutup.mp4"
+                                }
+                              ]
+                            },
+    {
+      "name": "UNPAID ADS",
+      "stories": [
+        {
+          "id": "temankereta",
+          "src": "assets/stories/unpaid-ads/kenalan-teman-kereta-final-2.mp4",
+          "title": "Teman Kereta",
+          "description": "Aplikasi Android pendamping perjalanan KRL Commuter Line Jabodetabek.",
+          "url": "https://temankereta.tech/",
+          "type": "video"
+        },
+        {
+          "id": "duacincincode",
+          "src": "assets/stories/unpaid-ads/duacincin-promo.mp4",
+          "title": "DuaCincin Code",
+          "description": "Coding agent di terminal, Claude Code, Codex, dan Antigravity bisa dipakai dari satu tempat.",
+          "url": "https://github.com/azizuzezo/duacincin-code",
+          "type": "video"
+        },
+        {
+          "id": "vitro",
+          "src": "assets/stories/unpaid-ads/vitro.mp4",
+          "title": "Vitro",
+          "description": "Youtube No Ads No Subcriptions",
+          "type": "video"
+        },
+        {
+          "id": "howtofix",
+          "src": "assets/stories/unpaid-ads/howtofix-promo.mp4",
+          "title": "HowToFix",
+          "description": "Platform Ai Gratis untuk developer",
+          "url": "https://howtofix.id/",
+          "type": "video"
+        },
+        {
+          "id": "klero",
+          "src": "assets/stories/unpaid-ads/klero.mp4",
+          "title": "Klero",
+          "description": "Ukur download, upload, ping, dan jitter dengan KLERO by LuminVer. Tanpa akun.",
+          "url": "https://klero-speedtest.vercel.app/",
+          "type": "video"
+        }
+      ]
+    }
+  ]
+}
